@@ -1,0 +1,6 @@
+{
+  "name": "Eve Browser",
+  "description": "A lightweight classic Android browser with a warm sunset theme, sun-setting loading animation, built-in ad blocker, fast engine, and offline reading mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

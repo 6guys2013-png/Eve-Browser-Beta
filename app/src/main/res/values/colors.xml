@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sunset_cream">#FFF6E2C9</color>
+    <color name="sunset_paper">#FFFAF2E6</color>
+    <color name="sunset_terracotta">#FFF47841</color>
+    <color name="sunset_marigold">#FFF49A32</color>
+    <color name="sunset_espresso">#FF2B1810</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Eve Browser</string>
+    <string name="tagline">Light. Fast. Distraction-free.</string>
+    <string name="search_or_type_url">Search or enter web address</string>
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="home">Home</string>
+    <string name="offline_library">Offline Reading</string>
+    <string name="tabs_and_menu">Tabs &amp; Menu</string>
+    <string name="reader_mode">Reader Mode</string>
+    <string name="exit_reader_mode">Exit Reader Mode</string>
+    <string name="save_offline">Save Offline</string>
+    <string name="saved_offline">Saved Offline</string>
+    <string name="ad_block_shield">Ad Blocker</string>
+    <string name="reload">Reload</string>
+    <string name="stop_loading">Stop</string>
+    <string name="new_tab">New Tab</string>
+    <string name="close_tab">Close Tab</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="history">History</string>
+    <string name="quick_dials">Quick Access</string>
+    <string name="recent_offline">Ready Offline</string>
+    <string name="sunset_loading">Sun setting as page loads</string>
+    <string name="error_load_title">Could not load page</string>
+    <string name="error_load_subtitle">Check your connection or open a saved article from Offline Reading.</string>
+</resources>
